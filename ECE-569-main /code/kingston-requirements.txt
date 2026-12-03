@@ -1,0 +1,6 @@
+numpy>=2,<3
+scipy>=1.14,<2
+qiskit==2.6.2
+stim==1.16.0
+clifft==0.7.0
+lightstim @ git+https://github.com/QuTone/LightStim.git@2bbc8006764e4745cfd739c2e65e8e81db09ee20

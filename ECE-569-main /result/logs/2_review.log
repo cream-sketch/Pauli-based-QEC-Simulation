@@ -1,0 +1,20 @@
+$ python code/kingston_review.py
+Working wires: 15 -> 5. Rotation weights: {1: 4, 3: 10, 5: 1}
+Kingston raw logical resource: 74.72%
+Modeled logical gate infidelity
+  H     0.00020%
+  S     0.65333%
+  CNOT  3.34344%
+  idle  0.14667%
+
+Recorded production runs
+Model      Circuit  Probe    Accepted / attempts   Acceptance   Fidelity
+physical   before   plus      2083 / 320000       0.651%     84.49%
+physical   before   bell      2037 / 320000       0.637%     88.38%
+encoded    before   plus      1908 / 300000       0.636%     48.51%
+encoded    before   bell      1877 / 300000       0.626%     65.67%
+physical   after    plus     62426 / 160000      39.016%     93.71%
+physical   after    bell     62785 / 160000      39.241%     92.31%
+encoded    after    plus     19238 / 300000       6.413%     50.63%
+encoded    after    bell     18763 / 300000       6.254%     54.99%
+exit=0 elapsed=0s

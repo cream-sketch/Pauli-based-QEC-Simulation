@@ -1,0 +1,19 @@
+$ python code/kingston_stages.py --circuits result/circuits
+T location   Uncompressed Z factors            Compressed Z factors
+q0           q0                               A
+q1           q1                               B
+q2           q0 q1 q2 q14                     A B L
+q3           q3                               C
+q4           q0 q3 q4 q14                     A C L
+q5           q1 q3 q5 q14                     B C L
+q6           q0 q1 q3 q6                      A B C
+q7           q7                               D
+q8           q0 q7 q8 q14                     A D L
+q9           q1 q7 q9 q14                     B D L
+q10          q0 q1 q7 q10                     A B D
+q11          q3 q7 q11 q14                    C D L
+q12          q0 q3 q7 q12                     A C D
+q13          q1 q3 q7 q13                     B C D
+q14          q0 q1 q3 q7 q14                  A B C D L
+Verified all 32,768 input words and all 15 projected axes.
+exit=0 elapsed=0s

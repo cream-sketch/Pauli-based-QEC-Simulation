@@ -1,0 +1,20 @@
+$ python code/kingston_review.py --shots 4096 --channels result/factory_channels.json
+Working wires: 15 -> 5. Rotation weights: {1: 4, 3: 10, 5: 1}
+Kingston raw logical resource: 74.72%
+Modeled logical gate infidelity
+  H     0.00020%
+  S     0.65333%
+  CNOT  3.34344%
+  idle  0.14667%
+
+Fresh LightStim samples from rebuilt circuits
+Model      Circuit  Probe    Accepted / attempts   Acceptance   Fidelity
+physical   before   plus        28 / 4096         0.684%     85.71%
+physical   before   bell        32 / 4096         0.781%     93.75%
+encoded    before   plus        29 / 4096         0.708%     50.00%
+encoded    before   bell        27 / 4096         0.659%     60.49%
+physical   after    plus      1615 / 4096        39.429%     93.25%
+physical   after    bell      1589 / 4096        38.794%     92.41%
+encoded    after    plus       251 / 4096         6.128%     51.00%
+encoded    after    bell       249 / 4096         6.079%     51.81%
+exit=0 elapsed=25s

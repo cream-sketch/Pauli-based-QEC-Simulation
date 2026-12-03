@@ -1,0 +1,24 @@
+$ python code/kingston_review.py --resources
+
+physical before: 1 accepted outputs at 84.49% fidelity
+  Per attempt: 16 wires including injection, 15 raw states, 83 circuit CNOTs
+  Acceptance 0.651%; expected attempts 153.62; expected raw states consumed 2,304.37
+  Per attempt: 398 native CZs, 65.052 us to herald
+  Expected native CZs 61,142.58; serial factory time 9.9936 ms; reserved volume 159.8974 qubit-ms
+
+encoded before: 1 accepted outputs at 48.51% fidelity
+  Per attempt: 16 wires including injection, 15 raw states, 83 circuit CNOTs
+  Acceptance 0.636%; expected attempts 157.23; expected raw states consumed 2,358.49
+  Expected source preparations at 75.6% yield: 3,119.70
+
+physical after: 1 accepted outputs at 93.71% fidelity
+  Per attempt: 6 wires including injection, 15 raw states, 59 circuit CNOTs
+  Acceptance 39.016%; expected attempts 2.56; expected raw states consumed 38.45
+  Per attempt: 138 native CZs, 39.384 us to herald
+  Expected native CZs 353.70; serial factory time 0.1009 ms; reserved volume 0.6057 qubit-ms
+
+encoded after: 1 accepted outputs at 50.63% fidelity
+  Per attempt: 6 wires including injection, 15 raw states, 59 circuit CNOTs
+  Acceptance 6.413%; expected attempts 15.59; expected raw states consumed 233.91
+  Expected source preparations at 75.6% yield: 309.41
+exit=0 elapsed=0s

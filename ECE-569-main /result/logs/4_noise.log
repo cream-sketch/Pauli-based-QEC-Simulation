@@ -1,0 +1,2 @@
+$ python code/kingston_noise.py --shots 4096 > result/bell_probe_residual.json
+exit=0

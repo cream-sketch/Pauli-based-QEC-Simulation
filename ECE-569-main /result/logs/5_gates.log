@@ -1,0 +1,10 @@
+$ python code/kingston_gates.py --shots 1000000 --output result/logical_gates.json
+H      0.000267%
+S      0.646067%
+CNOT   3.345920%
+idle   0.154267%
+prepZ  5.220300%
+prepX  3.794100%
+measZ  0.359900%
+measX  0.285400%
+exit=0 elapsed=2s
